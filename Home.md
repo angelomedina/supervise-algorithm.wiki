@@ -13,4 +13,4 @@ Esta Wiki está enfocada en la explicación del funcionamiento
 
 ***
 
-Continuar[➡️]()
+Continuar[➡️](https://github.com/angelomedina/supervise-algorithm/wiki/Home)
