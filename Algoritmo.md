@@ -14,4 +14,4 @@ De las cuales ayudaron con la programación del código de regresión lineal(Ya 
 Con esto, el sistema puede predecir el número de infectados de un día determinado y mostrar la información en un gráfico definiendo las variables “x” y “y”..
 
 
-Continuar [➡️](https://github.com/angelomedina/supervise-algorithm/wiki/Home)
+Continuar [➡️](https://github.com/angelomedina/supervise-algorithm/wiki/Docker)
