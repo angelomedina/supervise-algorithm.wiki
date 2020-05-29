@@ -16,4 +16,4 @@ Dados los acontecimientos recientes a nivel mundial en lo que respecta al nuevo 
 
 ***
 
-Continuar [➡️](https://github.com/angelomedina/supervise-algorithm/wiki/Algorimo)
+Continuar [➡️](https://github.com/angelomedina/supervise-algorithm/wiki/Algoritmo)
