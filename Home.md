@@ -1,7 +1,7 @@
 
 # **Tarea corta: algoritmos supervisado**
 ***
-Esta Wiki está enfocada en la explicación del funcionamiento del algoritmo de regresión lineal para ver la relación de días y casos confirmados en Costa Rica.
+Esta Wiki está enfocada en la explicación del funcionamiento del algoritmo de regresión lineal para determinar la relación de días y casos confirmados en Costa Rica.
 
 Dados los acontecimientos recientes a nivel mundial en lo que respecta al nuevo COVID-19, muchas personas especulan o hablan del incremento en el número de casos, o la rapidez con la que este se esparce a nivel mundial. Por lo que surge la idea de utilizar datasets acerca de la afectación de este virus en Costa Rica para poder obtener un estimado de posibles casos de COVID-19 en un día específico en el país. Cabe destacar que el dataset  fue realizado por los integrantes del grupo con información real proveniente de la página del Ministerio de Salud, dónde se podría extraer mucha más información, pero en esta ocasión se limitará al número de casos por día.
 
