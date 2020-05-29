@@ -1,5 +1,5 @@
 
-# **Tarea corta: algoritmos supervisado**
+# **Descripción del Problema**
 ***
 Esta Wiki está enfocada en la explicación del funcionamiento del algoritmo de regresión lineal para determinar la relación de días y casos confirmados en Costa Rica.
 
